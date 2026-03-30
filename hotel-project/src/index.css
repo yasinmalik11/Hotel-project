@@ -1,1 +1,42 @@
 @import "tailwindcss";
+  
+#right::-webkit-scrollbar{
+    display: none;
+}
+#maindiv{
+    background-color:rgba(0, 0,0, 0.4);
+}
+
+.blackdiv{
+    background-color: rgba(0, 0,0, 0.3);
+    display: none;
+    width:100%;
+    height: 100%;
+    position: fixed;
+    transition: 0.3s;
+
+}
+.modalShow{
+    display: block;
+
+
+}
+.enquiry{
+    width: 300px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    background-color: #fff;
+    position: relative;
+    top: -300px;
+    position: fixed;
+    transition: 3s;
+     align-items: center;
+     justify-content: center;
+     left: 550px;
+}
+.showmodel{
+    top: 170px;
+    align-items: center;
+}

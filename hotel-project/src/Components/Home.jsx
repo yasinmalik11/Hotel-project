@@ -1,6 +1,11 @@
 import React from "react";
-// import About from "./About";
-
+import About from "./About";
+import { Link } from "react-router-dom";
+import Explore from "./Explore";
+import Survices from "./Survices";
+import Staff from "./Staff";
+import Footer from "./Footer";
+import Rooms from "./Rooms";
 function Home() {
   return (
     <>
@@ -11,8 +16,7 @@ function Home() {
           "url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e')",
       }}
     >
-      {/* Dark Overlay */}
-      <div className="absolute inset-0 bg-black/60"></div>
+   <div className="absolute inset-0 bg-black/60"></div>
 
       {/* Content */}
       <div className="relative z-10 mb-20 text-center px-6 max-w-4xl">
@@ -39,7 +43,12 @@ function Home() {
         </div>
       </div>
     </section>
-    {/* <About/> */}
+    <About/>
+    <Rooms/>
+    <Explore/>
+    <Survices/>
+    <Staff/>
+    <Footer/>
     </>
   );
 }
