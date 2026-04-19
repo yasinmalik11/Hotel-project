@@ -11,7 +11,7 @@ function LeftEnquiry(props) {
             <div className='my-4'>
                 <label className='text-3xl font-semibold '>UserName</label><br />
             <input type="text" placeholder='' className='my-2 border-2 rounded border-black w-full text-4xl' required
-            value={props.user}
+            value={props.users}
              onChange={(e)=>{
                 props.setUser(e.target.value)
                 console.log(e.target.value);

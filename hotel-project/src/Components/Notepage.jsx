@@ -1,6 +1,6 @@
 import React from 'react'
 
-function Notepage(props) {
+function Notepage({summitHundiling,setDetail,deletenote,setTitle,task}) {
 
 
 
@@ -8,8 +8,8 @@ function Notepage(props) {
     <>
     <div className="bg-black grid grid-cols-2 ">
     <form  onSubmit={(e)=>{
-        props.summitHundiling(e)
-        props.setDetail('')
+        summitHundiling(e)
+        setDetail('')
     }} 
     className=" p-10 w-fit ">
      
@@ -18,7 +18,8 @@ function Notepage(props) {
             <input type="text" placeholder='Enter Your Name' className='w-full p-3 text-2xl border-2 text-white border-white' required
             // value={title}
             onChange={(e)=>{
-           props.setTitle(e.target.value)
+           setTitle(e.target.value)
+           
                 
             }} />
 
@@ -26,7 +27,7 @@ function Notepage(props) {
             // value={detail}
             required
             onChange={(e)=>{
-              props.setDetail(e.target.value)
+              setDetail(e.target.value)
             }} />
   <button
      className=' px-3 hover:scale-90 active:bg-gray-300 py-2 text-2xl font-semibold text-black bg-white rounded mt-10' >Add Note</button>
@@ -36,12 +37,12 @@ function Notepage(props) {
     <div className="border-2 font-bold border-white ">
       <h1 className='py-20 px-5 text-white text-4xl'>Recent Notes</h1>
       <div className='grid grid-cols-3 overflow-auto gap-5 px-5 h-full text-white'>
-       {props.task.map(function(elem,idx){
+       {task?.map(function(elem,idx){
         return  <div key={idx} className='bg-white h-55 w-49 text-black rounded  flex flex-col justify-between ' >
           <h3 className='text-xl p-3 '>{elem.title} </h3>
           <p className='px-3  py5 text-wrap  font-medium'>{elem.detail}</p>
           <button onClick={(idx)=>{
-               props.deletenote(idx)
+               deletenote(idx)
                
           }} className='bg-red-500  items-center px-2 m-10 py-2 rounded'>Delete</button>
         </div>

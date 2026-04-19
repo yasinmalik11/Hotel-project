@@ -1,4 +1,6 @@
 @import "tailwindcss";
+
+
   
 #right::-webkit-scrollbar{
     display: none;
@@ -39,4 +41,18 @@
 .showmodel{
     top: 170px;
     align-items: center;
+}
+
+.background{
+    width: 1200px;
+    height: 600px;
+    float: left;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    object-fit: cover;
+    padding: none;
+    position: fixed;
+    z-index: -1;
 }
